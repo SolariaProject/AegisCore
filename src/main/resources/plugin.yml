@@ -1,0 +1,9 @@
+name: aegiscore
+version: '${version}'
+
+main: solariaproject.aegiscore.Main
+api-version: '26.2'
+load: POSTWORLD
+depend:
+  - CombatManager
+  - LuckPerms
